@@ -115,11 +115,5 @@ A focused look at the learned class separation by each model:
 
 ---
 
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
-
 *Educational project for comparative machine learning and biomedical data science.*
 
