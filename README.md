@@ -35,7 +35,7 @@ The script demonstrates preprocessing, feature scaling, model training, evaluati
 
 1. **Clone the repository:**
     ```bash
-    git clone https://github.com/ZeinHaffei/breast-cancer-ml-comparison.git
+    git clone https://github.com/zeinalhaffei/Breast-Cancer-Classification.git
     cd breast-cancer-ml-comparison
     ```
 
@@ -112,12 +112,6 @@ A focused look at the learned class separation by each model:
 - scikit-learn
 - matplotlib
 - seaborn
-
----
-
-## Author
-
-- [Zein Al Haffei](https://github.com/ZeinHaffei)
 
 ---
 
