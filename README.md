@@ -36,7 +36,7 @@ The script demonstrates preprocessing, feature scaling, model training, evaluati
 1. **Clone the repository:**
     ```bash
     git clone https://github.com/zeinalhaffei/Breast-Cancer-Classification.git
-    cd breast-cancer-ml-comparison
+    cd Breast-Cancer-Classification
     ```
 
 2. **Install requirements:**
